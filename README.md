@@ -1,2 +1,3 @@
 # yashdubey-demo
-this is my first github
+This is my first github.
+Author-Yash Dubey
